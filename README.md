@@ -23,7 +23,7 @@ This is a UI prototype, not a payment service. No real payments or withdrawals a
 
 Publish the `main` branch from the repository root using GitHub Pages. The `.nojekyll` file enables direct static hosting. 
 
-[Open the live demo](https://sherldorbb.github.io/social-wallet/)
+[Open the live demo](https://evenspace.github.io/social-wallet/)
 
 ## Project structure
 
