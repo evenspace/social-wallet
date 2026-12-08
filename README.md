@@ -21,7 +21,9 @@ This is a UI prototype, not a payment service. No real payments or withdrawals a
 
 ## GitHub Pages
 
-Publish the `main` branch from the repository root using GitHub Pages. The `.nojekyll` file enables direct static hosting. The live demo URL will be added after deployment is verified.
+Publish the `main` branch from the repository root using GitHub Pages. The `.nojekyll` file enables direct static hosting. 
+
+[Open the live demo](https://sherldorbb.github.io/social-wallet/)
 
 ## Project structure
 
@@ -30,4 +32,4 @@ Publish the `main` branch from the repository root using GitHub Pages. The `.noj
 
 ## Development
 
-The project is being prepared for publication with AI-assisted documentation and source review. No production payment integration is included.
+The project was prepared for publication with AI-assisted documentation and source review. No production payment integration is included.
