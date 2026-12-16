@@ -2,6 +2,8 @@
 
 An interactive, mobile-style wallet prototype for social networking platforms, built with HTML, CSS, and vanilla JavaScript.
 
+[Open the live demo](https://evenspace.github.io/social-wallet/)
+
 ## Features
 
 - Wallet balance and coin top-up package selection
@@ -21,9 +23,7 @@ This is a UI prototype, not a payment service. No real payments or withdrawals a
 
 ## GitHub Pages
 
-Publish the `main` branch from the repository root using GitHub Pages. The `.nojekyll` file enables direct static hosting. 
-
-[Open the live demo](https://evenspace.github.io/social-wallet/)
+Publish the `main` branch from the repository root using GitHub Pages. The `.nojekyll` file enables direct static hosting.
 
 ## Project structure
 
